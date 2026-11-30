@@ -1,0 +1,6 @@
+url: https://github.com/xiatiandeyu2-droid/office-review
+name: xiatiandeyu2-droid/office-review
+category: skill
+description:
+  en: 'Validates Word and Excel submissions, fixes formatting without inventing missing data, merges versions, and reports issues per person.'
+  zh: '校验 Word 与 Excel 填报内容，只改写法不补内容，支持多版本合并与按人脱敏清单。'
